@@ -1,0 +1,33 @@
+# Eseguibili compilati
+/netrunner
+/netrunner.exe
+/netrunner-tray
+/netrunner-tray.exe
+/netrunner-desktop
+/netrunner-desktop.exe
+*.exe~
+/dist/
+*.test
+*.out
+coverage.*
+
+# Dati personali: non devono mai finire nel repository.
+# (NetRunner li tiene comunque in ~/.netrunner e ~/.ssh, fuori dal progetto.)
+servers.yaml
+servers.yaml.bak
+instance.json
+id_rsa*
+id_ed25519*
+id_ecdsa*
+id_dsa*
+*.ppk
+*.pem
+
+# Editor e sistema operativo
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

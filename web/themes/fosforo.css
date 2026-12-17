@@ -1,0 +1,44 @@
+/* @theme Fosforo | Monitor a fosfori verdi, linee di scansione */
+:root {
+  color-scheme: dark;
+  --bg: #020804;
+  --bg-alt: #031007;
+  --panel: #04100a;
+  --panel-2: #08190f;
+  --border: #0f3019;
+  --border-strong: #1a4d29;
+  --text: #8dffa8;
+  --muted: #3c8150;
+  --accent: #39ff6a;
+  --accent-2: #c6ff5a;
+  --accent-text: #021006;
+  --focus: #c6ff5a;
+  --danger: #ff5f4a;
+  --warn: #e8ff5a;
+  --ok: #39ff6a;
+  --st-up: #39ff6a;
+  --st-down: #ff5f4a;
+  --st-off: #164024;
+
+  --font-ui: "Cascadia Mono", "Cascadia Code", Consolas, ui-monospace, monospace;
+  --font-mono: var(--font-ui);
+  --title-transform: uppercase;
+  --title-spacing: .1em;
+  --radius: 0;
+  --radius-sm: 0;
+  --dot-radius: 0;
+
+  --glow: 0 0 8px color-mix(in srgb, var(--accent) 40%, transparent);
+  --glow-text: 0 0 5px color-mix(in srgb, var(--text) 55%, transparent);
+  --scanlines: repeating-linear-gradient(to bottom, rgba(0, 0, 0, .22) 0 1px, transparent 1px 3px);
+
+  --tag-sat: 0%; --tag-l-fg: 75%; --tag-bg-alpha: 0%; --tag-radius: 0;
+  --tag-mono: var(--accent);
+
+  --brand-mark: ">";
+  --brand-cursor: inline;
+  --ico-folder: "[+]"; --ico-folder-open: "[-]";
+  --ico-edit: "✎"; --ico-delete: "×"; --ico-copy: "⧉"; --ico-key: "#";
+  --ico-settings: "≡"; --ico-ping: "~"; --ico-add: "+"; --ico-reload: "↺"; --ico-link: "@"; --ico-net: "#";
+  --twisty-open: "-"; --twisty-closed: "+";
+}

@@ -1,0 +1,44 @@
+/* @theme Ambra | Terminale ambra anni '80, caldo e leggibile */
+:root {
+  color-scheme: dark;
+  --bg: #0b0600;
+  --bg-alt: #100900;
+  --panel: #130b01;
+  --panel-2: #1c1103;
+  --border: #3a2507;
+  --border-strong: #5a3a0c;
+  --text: #ffc35a;
+  --muted: #94692a;
+  --accent: #ffb000;
+  --accent-2: #ffe08a;
+  --accent-text: #120a00;
+  --focus: #ffe08a;
+  --danger: #ff4d2e;
+  --warn: #ffe08a;
+  --ok: #b6ff5c;
+  --st-up: #b6ff5c;
+  --st-down: #ff4d2e;
+  --st-off: #4a3010;
+
+  --font-ui: "Cascadia Mono", "Cascadia Code", Consolas, ui-monospace, monospace;
+  --font-mono: var(--font-ui);
+  --title-transform: uppercase;
+  --title-spacing: .08em;
+  --radius: 0;
+  --radius-sm: 0;
+  --dot-radius: 50%;
+
+  --glow: 0 0 8px color-mix(in srgb, var(--accent) 35%, transparent);
+  --glow-text: 0 0 4px color-mix(in srgb, var(--text) 45%, transparent);
+  --scanlines: repeating-linear-gradient(to bottom, rgba(0, 0, 0, .18) 0 1px, transparent 1px 3px);
+
+  --tag-sat: 0%; --tag-l-fg: 75%; --tag-bg-alpha: 0%; --tag-radius: 0;
+  --tag-mono: var(--accent-2);
+
+  --brand-mark: "■";
+  --brand-cursor: inline;
+  --ico-folder: "▪"; --ico-folder-open: "▫";
+  --ico-edit: "✎"; --ico-delete: "×"; --ico-copy: "⧉"; --ico-key: "⚿";
+  --ico-settings: "≡"; --ico-ping: "↯"; --ico-add: "+"; --ico-reload: "↻"; --ico-link: "↗"; --ico-net: "◎";
+  --twisty-open: "▾"; --twisty-closed: "▸";
+}

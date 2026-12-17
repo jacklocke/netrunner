@@ -1,0 +1,43 @@
+/* @theme Neon | Cyber: nero profondo, ciano e magenta, LED quadrati */
+:root {
+  color-scheme: dark;
+  --bg: #05070b;
+  --bg-alt: #080b11;
+  --panel: #0a0e15;
+  --panel-2: #0f1520;
+  --border: #172131;
+  --border-strong: #24344d;
+  --text: #c3d3e6;
+  --muted: #5a6c86;
+  --accent: #00e5ff;
+  --accent-2: #ff2bd6;
+  --accent-text: #001418;
+  --focus: #00e5ff;
+  --danger: #ff3864;
+  --warn: #ffd23f;
+  --ok: #2bff88;
+  --st-up: #2bff88;
+  --st-down: #ff3864;
+  --st-off: #2a3546;
+
+  --font-ui: "Cascadia Mono", "Cascadia Code", Consolas, ui-monospace, monospace;
+  --font-mono: var(--font-ui);
+  --title-transform: uppercase;
+  --title-spacing: .08em;
+  --radius: 2px;
+  --radius-sm: 1px;
+  --dot-radius: 1px;
+
+  --glow: 0 0 6px color-mix(in srgb, var(--accent) 55%, transparent);
+  --glow-text: 0 0 6px color-mix(in srgb, var(--accent) 45%, transparent);
+  --scanlines: none;
+
+  --tag-sat: 90%; --tag-l-fg: 70%; --tag-bg-alpha: 8%; --tag-radius: 1px;
+
+  --brand-mark: "▞▚";
+  --brand-cursor: inline;
+  --ico-folder: "▣"; --ico-folder-open: "▤";
+  --ico-edit: "✎"; --ico-delete: "✕"; --ico-copy: "⧉"; --ico-key: "⚿";
+  --ico-settings: "⚙"; --ico-ping: "⟳"; --ico-add: "+"; --ico-reload: "↻"; --ico-link: "↗"; --ico-net: "◎";
+  --twisty-open: "▾"; --twisty-closed: "▸";
+}

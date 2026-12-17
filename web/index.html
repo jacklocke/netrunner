@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NetRunner</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <link id="theme-css" rel="stylesheet" href="themes/neon.css">
+  <script src="boot.js"></script>
+</head>
+<body>
+  <canvas id="graph-bg" aria-hidden="true"></canvas>
+  <header class="topbar">
+    <a id="brand" class="brand" href="./" title="Home: chiude i pannelli e azzera ricerca e filtri"><span class="brand-mark" aria-hidden="true"></span>NetRunner<span class="brand-cursor" aria-hidden="true">_</span></a>
+    <div class="search">
+      <input id="search" type="search" placeholder="Cerca nome, host, utente, tag, note…  ( / o Ctrl+K )" autocomplete="off" aria-label="Cerca">
+    </div>
+    <button id="btn-net" class="net-btn" type="button" title="Strumenti di rete: porte e servizi, DNS, percorso, certificati TLS, ping continuo, Wake-on-LAN, subnet"><i class="ico ico-net"></i>Rete</button>
+    <div id="tag-filters" class="tag-filters" aria-label="Filtri per tag"></div>
+    <div class="actions">
+      <button id="btn-new-server" type="button" title="Nuovo server nella radice"><i class="ico ico-add"></i>Server</button>
+      <button id="btn-new-folder" type="button" title="Nuova cartella nella radice"><i class="ico ico-add"></i>Cartella</button>
+      <button id="btn-ping" type="button" title="Esegui subito il ping di tutti i server"><i class="ico ico-ping"></i>Ping</button>
+      <button id="btn-keys" type="button" title="Chiavi SSH in ~/.ssh"><i class="ico ico-key"></i>Chiavi</button>
+      <button id="btn-settings" type="button" title="Launcher, predefiniti, ping, aspetto"><i class="ico ico-settings"></i>Impostazioni</button>
+      <span class="theme-switch"><select id="theme-select" title="Tema (Alt+T per cambiare)" aria-label="Tema"></select></span>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <main class="layout">
+    <section class="tree-panel" aria-label="Server">
+      <div class="tree-head" aria-hidden="true"><span>Nome</span><span></span><span class="c-proto">Prot</span><span>Destinazione</span><span class="c-tags">Tag</span><span class="c-ping">Ping</span></div>
+      <div id="tree" class="tree" role="tree"></div>
+      <div id="root-drop" class="root-drop">Trascina qui per spostare nella radice</div>
+      <p class="hint muted">Frecce per muoverti · Invio apre · F2 modifica · scrivi per cercare · Canc elimina · doppio click connette</p>
+    </section>
+
+    <aside id="side" class="side" aria-live="polite">
+      <div class="empty muted">Seleziona un server per vederne i dettagli.</div>
+    </aside>
+  </main>
+
+  <dialog id="dlg" class="dlg">
+    <form method="dialog">
+      <p id="dlg-msg"></p>
+      <input id="dlg-input" type="text" autocomplete="off">
+      <div class="dlg-buttons">
+        <button value="cancel" type="submit" formnovalidate>Annulla</button>
+        <button id="dlg-ok" value="ok" type="submit" class="primary">OK</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <!-- Interfaccia: script classici che condividono le dichiarazioni globali;
+       l'ordine conta (main.js avvia tutto ed è l'ultimo). -->
+  <script src="app/core.js"></script>
+  <script src="app/tree.js"></script>
+  <script src="app/connect.js"></script>
+  <script src="app/side.js"></script>
+  <script src="app/ping.js"></script>
+  <script src="app/keys.js"></script>
+  <script src="app/settings.js"></script>
+  <script src="app/shortcuts.js"></script>
+  <script src="app/net.js"></script>
+  <script src="app/graph.js"></script>
+  <script src="app/main.js"></script>
+  <script src="fx.js"></script>
+</body>
+</html>
